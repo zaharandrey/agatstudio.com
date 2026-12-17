@@ -1,10 +1,11 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import Script from "next/script";
 import Reveal from "@/components/Reveal";
-import CoverArt from "@/components/CoverArt";
+import Image from "next/image";
+import ProjectCover from "@/components/ProjectCover";
 import FinalCTA from "@/components/sections/FinalCTA";
 import { projectsMeta, getProjectBySlug } from "@/lib/content/projects";
 import { breadcrumbSchema } from "@/lib/schema";
@@ -78,11 +79,64 @@ export default async function ProjectPage({
               {project.title}
             </h1>
             <p className="mt-6 max-w-xl text-lg text-fg-muted">{project.summary}</p>
+            <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
+              {project.liveUrl && (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-border px-5 py-2.5 text-sm font-semibold text-fg hover:border-accent hover:text-accent"
+                >
+                  {dict.workDetail.liveCta}
+                  <ArrowUpRight size={15} aria-hidden="true" />
+                </a>
+              )}
+              <ul className="flex flex-wrap gap-2" aria-label={dict.workDetail.stackLabel}>
+                {project.stack.map((item) => (
+                  <li
+                    key={item}
+                    className="rounded-full bg-bg-elevated px-3 py-1 font-mono text-[11px] uppercase tracking-wider text-fg-muted"
+                  >
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
           </Reveal>
         </div>
 
-        <CoverArt {...project.cover} className="mt-12 aspect-[21/9] w-full" />
+        <div className="mx-auto max-w-7xl px-6 lg:px-10">
+          <ProjectCover
+            project={project}
+            alt={project.title}
+            priority
+            className="mt-4 aspect-[16/10] w-full rounded-t-3xl border border-b-0 border-border"
+          />
+        </div>
       </section>
+
+      {project.gallery && project.gallery.length > 0 && (
+        <section className="border-b border-border">
+          <div className="mx-auto max-w-7xl px-6 py-16 lg:px-10">
+            <h2 className="font-mono text-xs font-medium uppercase tracking-[0.2em] text-accent">
+              {dict.workDetail.galleryLabel}
+            </h2>
+            <div className="mt-8 grid gap-6 sm:grid-cols-2">
+              {project.gallery.map((src) => (
+                <div key={src} className="relative aspect-[16/10] overflow-hidden rounded-3xl border border-border">
+                  <Image
+                    src={src}
+                    alt={project.title}
+                    fill
+                    sizes="(min-width: 640px) 50vw, 100vw"
+                    className="object-cover object-top"
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="border-b border-border">
         <div className="mx-auto max-w-4xl px-6 py-20 lg:px-10 lg:py-28">

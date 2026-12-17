@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import CoverArt from "@/components/CoverArt";
+import ProjectCover from "@/components/ProjectCover";
 import { localizeHref, type Locale } from "@/lib/i18n/config";
 import type { LocalizedProject } from "@/lib/content/projects";
 
@@ -10,7 +10,7 @@ export default function ProjectCard({ project, locale }: { project: LocalizedPro
       href={localizeHref(locale, `/work/${project.slug}`)}
       className="group block overflow-hidden rounded-3xl border border-border transition-colors hover:border-fg-muted"
     >
-      <CoverArt {...project.cover} className="aspect-[4/3] w-full" />
+      <ProjectCover project={project} alt={project.title} className="aspect-[4/3] w-full border-b border-border" />
       <div className="p-6">
         <div className="flex items-center justify-between gap-3">
           <span className="rounded-full border border-border px-3 py-1 font-mono text-[11px] uppercase tracking-wider text-fg-muted">

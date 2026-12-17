@@ -311,75 +311,99 @@ const dict = {
 
   portfolioSection: {
     eyebrow: "Selected work",
-    title: "Concepts, not claims.",
+    title: "What we've built.",
     description:
-      "AGAT is a new studio. Rather than invent clients or metrics, the work below is marked exactly as it is — concept explorations and AGAT Lab experiments.",
+      "AGAT is a new studio. This is our real work: concepts for companies, a demo store and our own Odoo jewelry store. Each one is labeled exactly as it is.",
     viewAllCta: "View all work",
   },
 
   projects: [
     {
-      slug: "concept-boutique-retail-website",
+      slug: "stalcraft",
       tag: "CONCEPT",
       pillar: "build",
-      title: "Concept — Boutique Retail Website",
+      title: "StalCraft — B2B Website for a Steel Fibre Manufacturer",
       summary:
-        "An AI-assisted design exploration for a small retail brand that needed an online presence that felt as considered as its physical store.",
+        "A concept website for a Ukrainian steel fibre manufacturer: catalogue, price list and a dosage calculator that lets an engineer size an order right on the site.",
       challenge:
-        "A single-location retail business with no website and a brand voice that lived entirely in-store — nothing to point customers to online.",
+        "A technical product for builders and engineers that is hard to sell with photos and tables alone: buyers need to know how much fibre their specific project requires.",
       strategy:
-        "Translate the in-store experience into a browsing flow: editorial product presentation first, checkout second.",
-      ai: "AI-generated layout and copy variations were used to explore multiple editorial directions quickly, before one was refined by hand.",
-      build: "A fast, content-driven storefront with a modular product template and an editorial homepage.",
-      automation: "A lightweight inventory-to-site sync concept, removing manual product updates.",
-      result: "Concept project — exploratory only, no live metrics to report.",
-    } as ProjectText,
+        "Turn the site into an engineer's tool: a dosage calculator, application pages by project type and a map of examples instead of generic claims about quality.",
+      ai: "We built the structure, copy in four languages and code together with AI, and checked every calculation and phrase by hand.",
+      build:
+        "A static Next.js site in four languages (UA, EN, DE, PL): calculator with CSV and PDF export, price list, catalogue, 15 application pages and a map of 20 projects.",
+      automation: "Dosage calculation and quote data happen in the browser, with no manual work from a sales manager.",
+      result: "A concept shown with the company's permission. Reference projects and certificate numbers in it are illustrative.",
+    },
     {
-      slug: "concept-personal-brand-ai-photoshoot",
+      slug: "trofey",
+      tag: "DEMO",
+      pillar: "build",
+      title: "TROFEY — Fishing Gear Online Store",
+      summary:
+        "A demo store for anglers with catalogue, cart, favourites, search and a quiz that builds a tackle set from four questions.",
+      challenge:
+        "A beginner angler gets lost among hundreds of rods, reels and lures and doesn't know what suits their water and target fish.",
+      strategy:
+        "Combine a regular store with an adviser: a tackle-picking quiz, short guides and clear specs next to every product.",
+      ai: "Design, copy and code were created together with AI; we checked photos, specs and the quiz logic by hand.",
+      build:
+        "A Next.js 16 and React 19 store: category catalogue, product pages, cart, favourites, quick search, a four-step quiz and a guides section.",
+      automation: "The quiz assembles a balanced set by fish, water, technique and budget.",
+      result: "A demo store: products, brands and specs are fictional, and orders are not processed.",
+    },
+    {
+      slug: "agat-jewelry",
+      tag: "OWN PROJECT",
+      pillar: "erp",
+      title: "AGAT Jewelry — Odoo Jewelry Store with Fiscal Receipts",
+      summary:
+        "Our own jewelry online store on Odoo 19 with a custom theme and fiscal modules for Checkbox and Ukrainian software cash registers (PRRO).",
+      challenge:
+        "An online store in Ukraine must issue fiscal receipts, and Odoo does not work with Ukrainian software cash registers out of the box.",
+      strategy:
+        "Run the store, stock and accounting in one Odoo system and write the modules that connect it to Ukrainian fiscal services.",
+      ai: "AI helped write the modules, theme and copy; we tested the Checkbox integration with test receipts.",
+      build:
+        "Odoo 19 Community in Docker: a custom store theme plus Checkbox and PRRO modules that issue a receipt after payment.",
+      automation: "Order, payment and fiscal receipt run as one chain, with no manual entry.",
+      result: "In development: the store has not launched yet, so there are no metrics.",
+    },
+    {
+      slug: "eko-systema",
       tag: "CONCEPT",
-      pillar: "create",
-      title: "Concept — Personal Brand AI Photoshoot",
+      pillar: "build",
+      title: "Eco-System — Website for an Access-Control Integrator",
       summary:
-        "A virtual photoshoot concept exploring how far AI-generated imagery can carry a personal brand without a physical studio session.",
+        "A concept corporate site for a company that installs video intercoms and access control for residential buildings and businesses.",
       challenge:
-        "A founder needed a consistent set of portrait and lifestyle imagery for a personal brand launch, with no time for a traditional shoot.",
-      strategy: "Define a visual identity — wardrobe, setting, mood — before generating a single frame.",
-      ai: "AI image generation and editing produced a cohesive image set across multiple settings and poses from that one identity brief.",
-      build: "A curated gallery of the resulting stills, prepared for web, social and print use.",
-      automation: "Not applicable to this concept.",
-      result: "Concept project — exploratory only, no live metrics to report.",
-    } as ProjectText,
+        "The integrator's clients, from residents' associations to offices, have different needs, and the site has to show the right solution fast and lead to a request.",
+      strategy:
+        "Organise services by type of building and present the equipment so a non-technical client understands what they need.",
+      ai: "We built the structure, copy and code together with AI and checked the technical descriptions by hand.",
+      build: "A Next.js 16 site with solutions, equipment and a request form.",
+      automation: "Requests from the form land in one place instead of calls and emails across channels.",
+      result: "A concept prepared to present to the company; not yet on a live domain.",
+    },
     {
-      slug: "concept-saas-support-agent",
+      slug: "havryliuk-clinic",
       tag: "CONCEPT",
-      pillar: "agents",
-      title: "Concept — SaaS Support Agent",
+      pillar: "build",
+      title: "Havryliuk Clinic — Dental Clinic Website",
       summary:
-        "An AI support-agent concept for a small SaaS product, designed to answer common questions before a human ever has to.",
+        "A concept for a premium bilingual dental clinic website: services, doctors, technology and appointment booking.",
       challenge:
-        "A small product team was spending hours a week answering the same handful of onboarding questions.",
-      strategy: "Scope the agent to a narrow, well-documented set of tasks rather than an open-ended chatbot.",
-      ai: "An AI agent trained on the product's own documentation to answer, triage and escalate only when needed.",
-      build: "A chat widget concept wired into the product's existing help center content.",
-      automation: "Escalation to a human via existing support tooling when the agent reaches its limits.",
-      result: "Concept project — exploratory only, no live metrics to report.",
-    } as ProjectText,
-    {
-      slug: "concept-local-business-automation",
-      tag: "AGAT LAB",
-      pillar: "grow",
-      title: "AGAT Lab — Local Business Automation System",
-      summary:
-        "An internal lab experiment connecting booking, follow-up and review requests into a single automated workflow for a service business.",
-      challenge:
-        "Service businesses often lose leads between the first inquiry and the booked appointment — this experiment targeted that gap.",
-      strategy: "Map the lead-to-booking journey and automate the handoffs, not the judgment calls.",
-      ai: "An AI agent drafts personalized follow-up messages based on the inquiry, for human approval before sending.",
-      build: "A workflow prototype connecting a booking form, a messaging step and a review-request trigger.",
-      automation: "Built entirely in n8n as a portable, inspectable workflow.",
-      result: "Lab experiment — exploratory only, no live metrics to report.",
-    } as ProjectText,
+        "Patients choose a clinic on trust, and a plain list of services and prices conveys neither the doctors' level nor the atmosphere.",
+      strategy:
+        "Calm premium design, dedicated service and doctor pages, honest FAQ answers and easy booking from a phone.",
+      ai: "We developed the design system, copy and code together with AI, checking every screen by hand.",
+      build:
+        "A static Astro site in Ukrainian and English: custom design system, service and doctor pages, FAQ and a mobile booking bar.",
+      automation: "The booking form and call buttons stay within reach on mobile, so a patient can book in a few taps.",
+      result: "A concept: some content is still being filled in, and no real patient data is used.",
+    },
   ],
+
 
   workDetail: {
     backLink: "All work",
@@ -392,6 +416,9 @@ const dict = {
       { key: "result", label: "Result" },
     ],
     ctaStartSimilar: "Start a project like this",
+    liveCta: "Open the site",
+    stackLabel: "Stack",
+    galleryLabel: "Screens",
   },
 
   labSection: {
@@ -593,9 +620,9 @@ const dict = {
   workPage: {
     pageHero: {
       eyebrow: "Selected work",
-      title: "Concepts, not claims.",
+      title: "What we've built.",
       description:
-        "AGAT is a new studio. Rather than invent clients or metrics, everything here is marked exactly as it is — a concept exploration or an AGAT Lab experiment.",
+        "Concepts for companies, a demo store and our own Odoo jewelry store. No invented metrics: every project is labeled exactly as it is — concept, demo or own project.",
     },
   },
 
