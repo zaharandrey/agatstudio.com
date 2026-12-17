@@ -34,6 +34,7 @@ export const projectsMeta: ProjectMeta[] = [
     pillar: "build",
     cover: { from: "#151a17", to: "#0b0b0a", pattern: "wave" },
     image: "/work/trofey/cover.jpg",
+    gallery: ["/work/trofey/catalog.jpg"],
     liveUrl: "https://trofey.vercel.app",
     stack: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS"],
   },
