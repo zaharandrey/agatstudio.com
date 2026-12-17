@@ -54,6 +54,7 @@ export const projectsMeta: ProjectMeta[] = [
     slug: "havryliuk-clinic",
     pillar: "build",
     cover: { from: "#18161a", to: "#0b0b0a", pattern: "dot" },
+    image: "/work/havryliuk-clinic/cover.svg",
     stack: ["Astro", "CSS design tokens", "UA / EN"],
   },
 ];

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <rect width="1440" height="900" fill="#343434"/>
+  <rect width="1440" height="88" fill="#2F3030"/>
+  <line x1="0" y1="88" x2="1440" y2="88" stroke="#F3EFE8" stroke-opacity="0.12"/>
+  <text x="96" y="54" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="28" fill="#FAF9F6" letter-spacing="1">Havryliuk Clinic</text>
+  <g font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F3EFE8" fill-opacity="0.8">
+    <text x="720" y="50">Послуги</text>
+    <text x="820" y="50">Про клініку</text>
+    <text x="950" y="50">Лікарі</text>
+    <text x="1040" y="50">Контакти</text>
+  </g>
+  <rect x="1150" y="28" width="194" height="34" rx="2" fill="#F3EFE8"/>
+  <text x="1247" y="50" text-anchor="middle" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#343434" letter-spacing="1">ЗАПИСАТИСЯ</text>
+
+  <line x1="96" y1="200" x2="140" y2="200" stroke="#B7A078"/>
+  <text x="156" y="205" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#B7A078" letter-spacing="3">HAVRYLIUK CLINIC</text>
+  <text x="92" y="320" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="92" fill="#FAF9F6">Сучасна стоматологія.</text>
+  <text x="92" y="420" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="92" font-style="italic" fill="#FAF9F6">Уважно й персонально.</text>
+
+  <rect x="96" y="486" width="330" height="54" rx="2" fill="#F3EFE8"/>
+  <text x="261" y="519" text-anchor="middle" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#343434">Записатися на консультацію →</text>
+  <rect x="442" y="486" width="170" height="54" rx="2" fill="none" stroke="#F3EFE8" stroke-opacity="0.5"/>
+  <text x="527" y="519" text-anchor="middle" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F3EFE8">Послуги</text>
+
+  <rect x="0" y="610" width="1440" height="290" fill="#3A3430"/>
+  <text x="96" y="664" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#B7A078" letter-spacing="3">01 · ПОСЛУГИ</text>
+  <g font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="34" fill="#F3EFE8">
+    <text x="96" y="732"><tspan fill="#B7A078" font-size="20">01  </tspan>Імплантація</text>
+    <text x="96" y="796"><tspan fill="#B7A078" font-size="20">02  </tspan>Естетична стоматологія</text>
+    <text x="96" y="860"><tspan fill="#B7A078" font-size="20">03  </tspan>Вініри</text>
+    <text x="760" y="732"><tspan fill="#B7A078" font-size="20">04  </tspan>Ортодонтія</text>
+    <text x="760" y="796"><tspan fill="#B7A078" font-size="20">05  </tspan>Професійна гігієна</text>
+    <text x="760" y="860"><tspan fill="#B7A078" font-size="20">06  </tspan>Дитяча стоматологія</text>
+  </g>
+  <g stroke="#F3EFE8" stroke-opacity="0.12">
+    <line x1="96" y1="756" x2="680" y2="756"/><line x1="96" y1="820" x2="680" y2="820"/>
+    <line x1="760" y1="756" x2="1344" y2="756"/><line x1="760" y1="820" x2="1344" y2="820"/>
+  </g>
+</svg>

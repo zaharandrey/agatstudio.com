@@ -400,7 +400,7 @@ const dict = {
       build:
         "A static Astro site in Ukrainian and English: custom design system, service and doctor pages, FAQ and a mobile booking bar.",
       automation: "The booking form and call buttons stay within reach on mobile, so a patient can book in a few taps.",
-      result: "A concept: some content is still being filled in, and no real patient data is used.",
+      result: "A concept: some content is still being filled in, so we show only the finished parts of the design. No real patient data is used.",
     } as ProjectText,
   ],
 
