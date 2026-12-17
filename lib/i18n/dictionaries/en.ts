@@ -334,7 +334,7 @@ const dict = {
         "A static Next.js site in four languages (UA, EN, DE, PL): calculator with CSV and PDF export, price list, catalogue, 15 application pages and a map of 20 projects.",
       automation: "Dosage calculation and quote data happen in the browser, with no manual work from a sales manager.",
       result: "A concept shown with the company's permission. Reference projects and certificate numbers in it are illustrative.",
-    },
+    } as ProjectText,
     {
       slug: "trofey",
       tag: "DEMO",
@@ -351,7 +351,7 @@ const dict = {
         "A Next.js 16 and React 19 store: category catalogue, product pages, cart, favourites, quick search, a four-step quiz and a guides section.",
       automation: "The quiz assembles a balanced set by fish, water, technique and budget.",
       result: "A demo store: products, brands and specs are fictional, and orders are not processed.",
-    },
+    } as ProjectText,
     {
       slug: "agat-jewelry",
       tag: "OWN PROJECT",
@@ -368,7 +368,7 @@ const dict = {
         "Odoo 19 Community in Docker: a custom store theme plus Checkbox and PRRO modules that issue a receipt after payment.",
       automation: "Order, payment and fiscal receipt run as one chain, with no manual entry.",
       result: "In development: the store has not launched yet, so there are no metrics.",
-    },
+    } as ProjectText,
     {
       slug: "eko-systema",
       tag: "CONCEPT",
@@ -384,7 +384,7 @@ const dict = {
       build: "A Next.js 16 site with solutions, equipment and a request form.",
       automation: "Requests from the form land in one place instead of calls and emails across channels.",
       result: "A concept prepared to present to the company; not yet on a live domain.",
-    },
+    } as ProjectText,
     {
       slug: "havryliuk-clinic",
       tag: "CONCEPT",
@@ -401,7 +401,7 @@ const dict = {
         "A static Astro site in Ukrainian and English: custom design system, service and doctor pages, FAQ and a mobile booking bar.",
       automation: "The booking form and call buttons stay within reach on mobile, so a patient can book in a few taps.",
       result: "A concept: some content is still being filled in, and no real patient data is used.",
-    },
+    } as ProjectText,
   ],
 
 
